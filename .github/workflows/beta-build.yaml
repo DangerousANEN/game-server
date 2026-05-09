@@ -1,6 +1,9 @@
 name: Branch Build and Push
 
 on:
+  push:
+    branches:
+      - "devin/**"
   workflow_dispatch:
     inputs:
       branch_name:
